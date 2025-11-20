@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 21st Birthday!</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #f5e9f0 0%, #e8dff5 100%);
+      padding: 40px 20px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 50px 40px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 40px;
+    }
+
+    .card-title {
+      font-size: 42px;
+      font-weight: 800;
+      color: #1a1a1a;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+
+    .card-subtitle {
+      font-size: 18px;
+      color: #888;
+    }
+
+    .badge-section {
+      text-align: right;
+    }
+
+    .badge-number {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .icon-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: white;
+    }
+
+    .icon-pink {
+      background: linear-gradient(135deg, #ff94d4, #ff6ec7);
+    }
+
+    .icon-purple {
+      background: linear-gradient(135deg, #dab3ff, #c9a8ff);
+    }
+
+    .postcard-section {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 30px;
+      padding-top: 30px;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    .photo-placeholder {
+      background: #f5f5f5;
+      border-radius: 12px;
+      height: 250px;
+      border: 2px dashed #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .photo-box {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    .photo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .message-section {
+      border-left: 3px dashed #e0e0e0;
+      padding-left: 30px;
+    }
+
+    .message-label {
+      font-size: 15px;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .message-to {
+      font-size: 28px;
+      color: #6b8cff;
+      font-family: 'Dancing Script', cursive;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    .message-text {
+      font-family: 'Dancing Script', cursive;
+      font-size: 24px;
+      color: #6b8cff;
+      line-height: 1.8;
+      font-weight: 500;
+    }
+
+    .message-text div {
+      margin-bottom: 8px;
+    }
+
+    .journal-content {
+      padding-top: 30px;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    .journal-greeting {
+      font-size: 18px;
+      color: #4a4a4a;
+      margin-bottom: 15px;
+    }
+
+    .journal-text {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #5a5a5a;
+      margin-bottom: 25px;
+    }
+
+    .signature-section {
+      text-align: right;
+      margin-top: 40px;
+    }
+
+    .signature-label {
+      font-size: 17px;
+      color: #5a5a5a;
+      margin-bottom: 6px;
+    }
+
+   .signature-name {
+  /* Fallback (for browsers that don't support clipped text) */
+  color: #b388d9;
+
+  /* Gradient background (will be visible only when clipped to text) */
+  background: linear-gradient(135deg, #ff94d4, #b388d9);
+
+  /* Enable background visible through text (WebKit browsers) */
+  -webkit-background-clip: text;
+  /* Also include the standard property (some tools like it) */
+  background-clip: text;
+
+  /* Make the fill transparent so background shows through (WebKit) */
+  -webkit-text-fill-color: transparent;
+  /* Some browsers need color set too (keeps fallback intact) */
+  color: transparent;
+
+  font-size: 32px;
+  font-family: 'Dancing Script', cursive;
+  font-weight: 600;
+}
+
+
+    @media (max-width: 768px) {
+      .postcard-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .photo-placeholder {
+        height: 200px;
+      }
+
+      .message-section {
+        border-left: none;
+        padding-left: 0;
+        border-top: 3px dashed #e0e0e0;
+        padding-top: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h1 class="card-title">Ishitaaaa</h1>
+          <p class="card-subtitle">12 Years of Friendship</p>
+        </div>
+
+        <div class="badge-section">
+          <div class="badge-number">N° 01/12</div>
+          <div class="icon-group">
+            <div class="icon-box icon-pink">❤</div>
+            <div class="icon-box icon-purple">🎉</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="postcard-section">
+
+        <div class="photo-placeholder">
+          <div class="photo-box">
+            <img src="2025____y.jpg" alt="Memory" class="photo-img">
+          </div>
+        </div>
+
+        <div class="message-section">
+          <div style="margin-bottom: 25px;">
+            <div class="message-label">To:</div>
+            <div class="message-to">My Best Friend</div>
+          </div>
+
+          <div>
+            <div class="message-label">Message:</div>
+            <div class="message-text">
+              <div>You are amazing!</div>
+              <div>Happy 21st Birthday!</div>
+              <div>Love you forever!</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">MY JOURNAL</h2>
+          <p class="card-subtitle">Celebrating our bond</p>
+        </div>
+
+        <div style="font-size: 16px; color: #888;">Entry #2024</div>
+      </div>
+
+      <div class="journal-content">
+        <p class="journal-greeting">To my dearest best friend,</p>
+
+        <p class="journal-text">
+          It feels like just yesterday we met, and now it's been twelve incredible years. You bring so much joy and laughter into my life. You're not just a friend, you're family.
+        </p>
+
+        <p class="journal-text">
+          As you turn 21, I want you to know how much you mean to me. Thank you for being the amazing, fun, and wonderful person you are. I cherish every moment we've shared and can't wait for all the adventures still to come.
+        </p>
+
+        <p class="journal-text">
+          Through late-night conversations, spontaneous adventures, and quiet moments of understanding, you've been my constant companion. For me, you have no cons—only pros. I am so grateful for your presence in my life.
+        </p>
+
+        <div class="signature-section">
+          <div class="signature-label">With all my love,</div>
+          <div class="signature-name">Your Best Friend</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
